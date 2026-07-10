@@ -7,7 +7,7 @@ statements in Python.
 
 ## Features
 
-- Takes arks as user input
+- Takes marks as user input
 - Calculates grades (A+, A, B, C,
 D, Fail)
 - Easy to understand for
@@ -31,6 +31,7 @@ elif, else)
 
 ```bash
 python grade_calculator.py
+```
 
 3. Enter marks when prompted.
 
@@ -58,4 +59,5 @@ Cybersecurity Learner
 Learning Git, GitHub, Python and
 Cybersecurity.
 
-Target Countries:Europeans | Gulf States
+Seeking future opportunities in
+Gulf & European countries.
